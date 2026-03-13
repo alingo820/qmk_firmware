@@ -18,7 +18,6 @@
 
 #ifdef LED_MATRIX_ENABLE
 /* RGB Matrix Driver Configuration */
-//#    define DRIVER_COUNT 1
 #    define SNLED27351_DRIVER_COUNT 1
 #    define SNLED27351_I2C_ADDRESS_1 SNLED27351_I2C_ADDRESS_GND
 
